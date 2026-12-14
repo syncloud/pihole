@@ -1,13 +1,13 @@
 local name = "pihole";
-local platform = '26.10.02';
+local platform = '26.12.01';
 local nginx = '1.30.7';
 local core = '6.6';
 local jq = '1.8.2';
 local web = '6.6.1';
 local ftl = '6.9';
 local store_publisher = 'stable-346';
-local distro_default = 'buster';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local playwright = '1.59.1';
 

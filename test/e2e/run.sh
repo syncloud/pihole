@@ -5,8 +5,8 @@ cd "$DIR"
 
 SPEC=${1:?usage: run.sh <spec>}
 
-export PLAYWRIGHT_FULL_DOMAIN=buster.com
-export PLAYWRIGHT_APP_DOMAIN=pihole.buster.com
+export PLAYWRIGHT_FULL_DOMAIN=trixie.com
+export PLAYWRIGHT_APP_DOMAIN=pihole.trixie.com
 export PLAYWRIGHT_DEVICE_USER=user
 export PLAYWRIGHT_DEVICE_PASSWORD=Password1
 export PLAYWRIGHT_PROJECT=desktop
