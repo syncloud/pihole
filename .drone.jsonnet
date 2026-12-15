@@ -1,5 +1,5 @@
 local name = "pihole";
-local platform = '26.12.01';
+local platform = '26.12.02';
 local nginx = '1.30.7';
 local core = '6.6';
 local jq = '1.8.2';
